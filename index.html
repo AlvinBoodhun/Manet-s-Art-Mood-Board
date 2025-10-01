@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manet Art Mood Board</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"> <!-- Links the external CSS file for styling -->
+</head>
+<body>
+
+  <!-- Vibrant Header Section -->
+  <header>
+    <div class="header-container"> <!-- A div container to center and structure the header content -->
+      <h1>Manet's Art Mood Board</h1>
+      <p>Immerse yourself in Manet's world of bold colors and contemporary art.</p>
+    </div>
+  </header>
+
+  <!-- Form Section to Enter Mood (URL, Quote, Color) -->
+  <section id="formSection">
+    <form id="moodForm"> <!-- The form element to submit the user's input -->
+      <input type="text" id="moodInput" placeholder="Enter 'painting', 'quotes' or press spacebar for emojis" />
+      <button type="submit">Add Mood</button> <!-- Submit button to add the mood item -->
+    </form>
+  </section>
+
+  <!-- Mood Board to display items -->
+  <div id="moodBoard"></div> <!-- This is where the mood items will be displayed -->
+
+  <script src="script.js"></script> 
+  <!-- Links the external JavaScript file that handles the functionality -->
+</body>
+</html>
